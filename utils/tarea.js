@@ -8,7 +8,7 @@ class tarea {
     this.fecha = fecha;
     this.prioridad = prioridad;
   }
-
+  //buenas tardes primer commit
   mostrarDatos() {
     const fechaStr =
       this.fecha instanceof Date ? this.fecha.toLocaleDateString() : this.fecha;
